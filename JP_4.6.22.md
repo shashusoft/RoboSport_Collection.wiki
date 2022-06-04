@@ -1,0 +1,1 @@
+In today`s class I learned about the github ,where we can share our projects to our teammembers.Then I learned about Wiki ,where we can write to our team about the problemes we face in coding or something is not working properly like that and then we created a groupe for the Robosport.
